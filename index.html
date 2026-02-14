@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assetes/css/style.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    <header class="bg-info text-white p-4 mb-4">
+        <h2>Student-TASK</h2>
+    </header>
+
+   <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card card shadow">
+                <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Add Student</h5>
+                    </div>
+                <div class="card-body ">
+                    <form id="stdForm">
+                        <div class="form-group">
+                            <label for="fname">Fname <sup>*</sup></label>
+                            <input type="text" id="fname" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Lname <sup>*</sup></label>
+                            <input type="text" id="lname" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <sup>*</sup></label>
+                            <input type="email" id="email" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact">Contact <sup>*</sup></label>
+                            <input type="text" id="contact" class="form-control" >
+
+                        </div>
+                        <button id="stdAddBtn" type="submit " class=" btn btn-outline-primary btn-sm btn-block">Add Student</button>
+                         <button id="stdUpdateBtn" type="button" class=" btnbtn-outline-primary btn-sm btn-block d-none ">Update Student</button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0"> Student List</h5>
+                </div>
+                <div class="card-body">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th>Sr No</th>
+                                <th>FullName</th>
+                                <th>Email</th>
+                                <th>Contact</th>
+                                <th>Edit</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stdContainer">
+                             
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+   </div>
+    
+    <script src="./assetes/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+</body>
+</html>
